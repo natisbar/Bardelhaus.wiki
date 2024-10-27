@@ -1,1 +1,2 @@
-Welcome to the Bardelhaus wiki!
+# Welcome to the Bardelhaus wiki!
+## Esto es una edición.
